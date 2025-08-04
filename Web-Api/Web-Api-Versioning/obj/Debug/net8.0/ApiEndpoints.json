@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "Web_Api_Versioning.Controllers.CountriesController",
+    "Method": "GetAllCountriesV1",
+    "RelativePath": "api/v1/Countries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Web_Api_Versioning.Controllers.CountriesController",
+    "Method": "GetAllCountriesV2",
+    "RelativePath": "api/v2/Countries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
